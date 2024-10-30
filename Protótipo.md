@@ -8,11 +8,19 @@
 
 ![tela1](https://github.com/user-attachments/assets/dbe2b43f-2352-4c2b-a27b-37fb27216175)
 
+- O botão Brasil irá levar para esta página, com uma lista das comidas típicas e famosas do Brasil.
+
 ![telaBrasil](https://github.com/user-attachments/assets/c0a43240-dfbe-407b-b642-5fc855c4f8f7)
+
+- O botão Mundo leva para uma tela com os continentes em que o usuário poderá escolher um deles.
 
 ![telaContinentes](https://github.com/user-attachments/assets/5914e9fc-acc0-4762-91ae-3f8daf4f02ea)
 
-![telaComida1](https://github.com/user-attachments/assets/f27ee11a-b4f7-40b0-8298-99a40c01e3a7) 
+- Após escolher um deles será direcionado para esta página com a lista de comidas típicas e famosas no continente.
+
+![telaComida1](https://github.com/user-attachments/assets/f27ee11a-b4f7-40b0-8298-99a40c01e3a7)
+
+- Esta página é a página que aparece após escolher uma comida, nesse caso a escolhida foi feijoada da lista de comidas do Brasil.
 
 ![telaComida2](https://github.com/user-attachments/assets/3cb27c8d-893b-4cbb-855e-2df72ead6cb0)
 
