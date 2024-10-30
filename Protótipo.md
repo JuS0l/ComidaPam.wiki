@@ -6,6 +6,8 @@
 
 - **Widgets utilizados**
 
+
+***
 - Image para a logo e as imagens da Bandeira do Brasil e do Mundo.
 - Text para o texto nos botões e o texto falando a finalidade do app.
 - ElevatedButton para os botões de Brasil e Mundo.
@@ -45,5 +47,3 @@
 ![telaComida1](https://github.com/user-attachments/assets/f27ee11a-b4f7-40b0-8298-99a40c01e3a7)
 
 ![telaComida2](https://github.com/user-attachments/assets/3cb27c8d-893b-4cbb-855e-2df72ead6cb0)
-
-
