@@ -18,9 +18,10 @@
 
 - Após escolher um deles será direcionado para esta página com a lista de comidas típicas e famosas no continente.
 
-![telaComida1](https://github.com/user-attachments/assets/f27ee11a-b4f7-40b0-8298-99a40c01e3a7)
-
 - Esta página é a página que aparece após escolher uma comida, nesse caso a escolhida foi feijoada da lista de comidas do Brasil.
+
+
+![telaComida1](https://github.com/user-attachments/assets/f27ee11a-b4f7-40b0-8298-99a40c01e3a7)
 
 ![telaComida2](https://github.com/user-attachments/assets/3cb27c8d-893b-4cbb-855e-2df72ead6cb0)
 
