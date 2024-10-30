@@ -1,1 +1,0 @@
-Desenvolvido por: Juliana da Silva Oliveira e Pedro Henrique Almeida Souza
