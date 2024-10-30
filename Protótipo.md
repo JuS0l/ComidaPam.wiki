@@ -10,11 +10,11 @@
 
 - O botão Brasil irá levar para esta página, com uma lista das comidas típicas e famosas do Brasil.
 
-![telaBrasil](https://github.com/user-attachments/assets/c0a43240-dfbe-407b-b642-5fc855c4f8f7)
+![telaBrasil](https://github.com/user-attachments/assets/9a8b4f7a-fd9d-48d0-b37a-44db52a2b2e9)
 
 - O botão Mundo leva para uma tela com os continentes em que o usuário poderá escolher um deles.
 
-![telaContinentes](https://github.com/user-attachments/assets/5914e9fc-acc0-4762-91ae-3f8daf4f02ea)
+![telaContinentes](https://github.com/user-attachments/assets/f691b884-40de-4a1a-a4f4-a1ce09655457)
 
 - Após escolher um deles será direcionado para esta página com a lista de comidas típicas e famosas no continente, nesse caso o escolhido é a Ásia.
 
