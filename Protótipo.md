@@ -16,10 +16,11 @@
 
 ![telaContinentes](https://github.com/user-attachments/assets/5914e9fc-acc0-4762-91ae-3f8daf4f02ea)
 
-- Após escolher um deles será direcionado para esta página com a lista de comidas típicas e famosas no continente.
+- Após escolher um deles será direcionado para esta página com a lista de comidas típicas e famosas no continente, nesse caso o escolhido é a Ásia.
+
+![telaÁsia](https://github.com/user-attachments/assets/17a52936-02ae-4a42-a65c-1a019f62664f)
 
 - Esta página é a página que aparece após escolher uma comida, nesse caso a escolhida foi feijoada da lista de comidas do Brasil.
-
 
 ![telaComida1](https://github.com/user-attachments/assets/f27ee11a-b4f7-40b0-8298-99a40c01e3a7)
 
