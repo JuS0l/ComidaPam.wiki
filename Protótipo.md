@@ -12,6 +12,8 @@
 
 - O botão Brasil irá levar para esta página, com uma lista das comidas típicas e famosas do Brasil.
 
+- **Widgets utilizados**: Image, Text e ElevatedButton.
+
 ![telaBrasil](https://github.com/user-attachments/assets/9a8b4f7a-fd9d-48d0-b37a-44db52a2b2e9)
 
 ## Tela dos Continentes
