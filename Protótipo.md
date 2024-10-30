@@ -6,4 +6,4 @@
 
 - **Widgets utilizados**: Image, Text e ElevatedButton.
 
-<img src = "https://github.com/JuS0l/App_IlhaBela/assets/150742951/7e187f83-e90e-4413-9455-e3f01e45440e" width = "360px" height = "800px"/>
+![tela1](https://github.com/user-attachments/assets/dbe2b43f-2352-4c2b-a27b-37fb27216175)
