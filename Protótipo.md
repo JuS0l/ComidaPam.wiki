@@ -12,4 +12,6 @@
 
 ![telaContinentes](https://github.com/user-attachments/assets/5914e9fc-acc0-4762-91ae-3f8daf4f02ea)
 
-![telaComida](https://github.com/user-attachments/assets/59e1b1c6-a84b-4bd8-8174-dc580242cb45)
+![telaComida1](https://github.com/user-attachments/assets/f27ee11a-b4f7-40b0-8298-99a40c01e3a7) ![telaComida2](https://github.com/user-attachments/assets/3cb27c8d-893b-4cbb-855e-2df72ead6cb0)
+
+
