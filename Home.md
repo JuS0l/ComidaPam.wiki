@@ -1,1 +1,1 @@
-Welcome to the ComidaPam wiki!
+Bem vindo a apresentação do protótipo do aplicativo Yummy Traditions.
