@@ -1,4 +1,4 @@
-######   Tela inicial
+# Tela inicial
 
 - Essa é a tela que aparecerá logo quando o usuário abrir o aplicativo.
 
