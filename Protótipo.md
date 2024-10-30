@@ -6,7 +6,7 @@
 
 - **Widgets utilizados**: Image, Text e ElevatedButton.
 
-![tela1](https://github.com/user-attachments/assets/dbe2b43f-2352-4c2b-a27b-37fb27216175)
+![tela1](https://github.com/user-attachments/assets/0078ee83-e6e1-4130-9b57-8820e98788dc)
 
 - O botão Brasil irá levar para esta página, com uma lista das comidas típicas e famosas do Brasil.
 
