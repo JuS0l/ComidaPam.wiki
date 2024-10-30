@@ -62,7 +62,7 @@
 
 ![telaÁsia](https://github.com/user-attachments/assets/17a52936-02ae-4a42-a65c-1a019f62664f)
 
-# Tela da descrição do aplicativo
+# Tela da descrição da comida
 
 - Esta página é a página que aparece após escolher uma comida, nesse caso a escolhida foi feijoada da lista de comidas do Brasil.
 
